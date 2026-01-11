@@ -1,0 +1,3 @@
+cluster name: Cluster0-fastapi-demo
+username: fastapi_auth
+password: fastapi_auth_demo
